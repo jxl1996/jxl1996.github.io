@@ -23,6 +23,7 @@ PGPASSWORD='你的密码' pg_restore -h 127.0.0.1 -p 5432 -U 用户名 -d 数据
 
 
 # 注意：--no-owner（大写 -O）的作用是跳过恢复备份里记录的对象所有者。新建的普通表、schema 和函数会归执行还原的角色所有。
+pg_restore -h 127.0.0.1 -p 5432 -U 用户名 -d 数据库 -w -1 -v --no-owner ".\source.dump"
 PGPASSWORD='你的密码' pg_restore -h 127.0.0.1 -p 5432 -U 用户名 -d 数据库 -w -1 -v --no-owner ./source.dump
 ```
 
